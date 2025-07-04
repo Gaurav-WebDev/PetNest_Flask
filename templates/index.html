@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetNest | Home</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static' , filename='css/index.css') }}">
+    <!-- FA CDN -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    {% extends 'base.html' %}
+
+   
+    <!-- Main Start -->
+
+    {% block main %}
+    <main>
+         <h1>Hello {{ name }}</h1>
+       <section class="hero">
+
+        <video autoplay muted loop>
+            <source src="{{ url_for('static' , filename='assets/videos/herobg.mp4') }}">
+        </video>
+
+
+      <div class="hero-txt">
+            <h1>Welcome to Pet Nest</h1>
+            <p>Fuel your pet's life</p>
+      </div>
+
+       </section>
+    </main>
+
+    {% endblock %}
+
+
+    <!-- Main End -->
+    
+</body>
+</html>

@@ -1,0 +1,23 @@
+ <!-- Navbar Start -->
+
+    <nav>
+        <div class="nav-logo">
+            <img src="{{ url_for('static' , filename='assets/images/logo.png') }}" alt="logo" height="70">
+        </div>
+
+        <div class="nav-links">
+            <ul>
+                <li><a href="/"><i class="fa-solid fa-house-chimney-user"></i> Home</a></li>
+                <li><a href="/about"><i class="fa-solid fa-address-card"></i> About</a></li>
+                <li><a href="./products.html"><i class="fa-solid fa-paw"></i> Products</a></li>
+                <li><a href="./contact.html"><i class="fa-solid fa-phone-volume"></i> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-btns">
+            <button>Buy Now</button>
+        </div>
+
+    </nav>
+
+    {% block main %} {% endblock %}
